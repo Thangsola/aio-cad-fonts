@@ -1,0 +1,5 @@
+(defun c:vns()
+(setq style (getstring "\nEnter Stylename : "))
+(setq font (getstring "\nEnter Fontname : "))
+(command "style" style (STRCAT font "," "vns") "0" "1" "0" "n" "n" "n")
+)
