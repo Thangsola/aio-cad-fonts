@@ -3546,10 +3546,10 @@
     "ZORBAGNL.SHX":  "fonts/CAD/ZORBAGNL.SHX",
     "ZZ-ARAB.SHX":  "fonts/CAD/ZZ-ARAB.SHX",
     "zzd.SHX":  "fonts/CAD/zzd.SHX",
-    "ГОСТ прямой.shx":  "fonts/CAD/ГОСТ прямой.shx",
-    "Гост прямойbig.shx":  "fonts/CAD/Гост прямойbig.shx",
-    "шрифт Д-431.shx":  "fonts/CAD/шрифт Д-431.shx",
-    "шрифт.shx":  "fonts/CAD/шрифт.shx",
+    "Ð“ÐžÐ¡Ð¢ Ð¿Ñ€ÑÐ¼Ð¾Ð¹.shx":  "fonts/CAD/Ð“ÐžÐ¡Ð¢ Ð¿Ñ€ÑÐ¼Ð¾Ð¹.shx",
+    "Ð“Ð¾ÑÑ‚ Ð¿Ñ€ÑÐ¼Ð¾Ð¹big.shx":  "fonts/CAD/Ð“Ð¾ÑÑ‚ Ð¿Ñ€ÑÐ¼Ð¾Ð¹big.shx",
+    "ÑˆÑ€Ð¸Ñ„Ñ‚ Ð”-431.shx":  "fonts/CAD/ÑˆÑ€Ð¸Ñ„Ñ‚ Ð”-431.shx",
+    "ÑˆÑ€Ð¸Ñ„Ñ‚.shx":  "fonts/CAD/ÑˆÑ€Ð¸Ñ„Ñ‚.shx",
     "AcadEref.ttf":  "fonts/Win/AcadEref.ttf",
     "AGENCYB.TTF":  "fonts/Win/AGENCYB.TTF",
     "AGENCYR.TTF":  "fonts/Win/AGENCYR.TTF",
@@ -3882,5 +3882,9 @@
     "webdings.ttf":  "fonts/Win/webdings.ttf",
     "wingding.ttf":  "fonts/Win/wingding.ttf",
     "WINGDNG2.TTF":  "fonts/Win/WINGDNG2.TTF",
-    "WINGDNG3.TTF":  "fonts/Win/WINGDNG3.TTF"
+    "WINGDNG3.TTF":  "fonts/Win/WINGDNG3.TTF",
+    ".VnArialH.ttf":  "fonts/Win/.VnArialH.ttf",
+    "cambria.ttf":  "fonts/Win/cambria.ttf",
+    "SimHei.ttf":  "fonts/Win/SimHei.ttf",
+    "SimSun.ttf":  "fonts/Win/SimSun.ttf"
 }
